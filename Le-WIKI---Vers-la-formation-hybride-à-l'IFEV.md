@@ -1,7 +1,7 @@
 # Vers la formation hybride à l'IFEV pour ses partenaires
 
 L'Institut de Formation des Enseignants du Vanuatu (IFEV) est l'une des institutions tertiaires du Vanuatu.
-L'IFEV en tant que membres de l'AUF reçoit des appels de manifestations par ses membres partenaires. Pour accéder aux projetS de l'AUF inscrivant dans l'axe n° 1 « Contribuer à assurer la qualité dans le domaine de la formation », de la Stratégie 2017-2021 de l’AUf, l'IFEV se doit fournir une manifestation d'intérêt de cet Appel régional à manifestation d’intérêt : Atelier de sensibilisation à la création de formations hybrides[Appel régional à manifestation d'intérêt : Atelier de sensibilisation à la création de formations hybrides ](https://www.auf.org/asie-pacifique/nouvelles/appels-a-candidatures/appel-regional-manifestation-dinteret-atelier-de-sensibilisation-la-creation-de-formations-hybrides/)
+L'IFEV en tant que membres de l'AUF reçoit des appels de manifestations par ses membres partenaires. Pour accéder aux projetS de l'AUF inscrivant dans l'axe n° 1 « Contribuer à assurer la qualité dans le domaine de la formation », de la Stratégie 2017-2021 de l’AUf, l'IFEV se doit fournir une manifestation d'intérêt de cet Appel régional à manifestation d’intérêt : Atelier de sensibilisation à la création de formations hybrides [Appel régional à manifestation d'intérêt : Atelier de sensibilisation à la création de formations hybrides ](https://www.auf.org/asie-pacifique/nouvelles/appels-a-candidatures/appel-regional-manifestation-dinteret-atelier-de-sensibilisation-la-creation-de-formations-hybrides/)
 
 Selon les prépartifs La clôture du dépôt des candidatures est fixée au 10 mai 2018 pour mise en place de l’atelier en juin 2018. 
 
