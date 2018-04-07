@@ -9,7 +9,8 @@ Il a été retenue que "Depuis plus de 20 ans, la direction régionale Asie-Paci
 
 Les solutions de l’hybridation, aussi bien que le virtuel intégral, sont désormais à la portée de tous, sous réserve de s’y préparer et d’avoir les prérequis nécessaires pour les réussir. Ainsi, partant de cette réalité tangible, la DRAP envisage d’accompagner ses partenaires universitaires francophones dans la région pour réussir leurs expériences de formations hybrides. Dans ce contexte, un guide d’accompagnement des formations hybrides a été élaboré par un expert de l’AUF, M. Mokhtar Ben Henda, maître de conférences à l’Université de Bordeaux. Il se présente comme un instrument d’accompagnement visant à identifier et décrire les repères nécessaires aux partenaires universitaires qui désirent monter une formation hybride de niveau licence ou master par l’intégration des technologies numériques dans les pratiques éducatives en mode présentiel."
 
-Il est très intéressant de constater les bénéfices et les besoins ressentis par les collègues formateurs de l'IFEV pour rendre les formations hybrides pour ses milles enseignants répartis dans les 80 îles de leur archipel Vanuatu.
+Il est très intéressant d'analyser les bénéfices et les besoins ressentis par les collègues formateurs de l'IFEV pour rendre les formations hybrides que doit offrir l'IFEV pour ses propres étudiants sur le place et sans négliger ses milles enseignants sur terrain répartis dans les 80 îles de leur archipel Vanuatu.
+
 
 
 
